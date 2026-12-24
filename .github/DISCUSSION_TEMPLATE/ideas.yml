@@ -1,0 +1,22 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for a Tokens4Humanity project? Search the existing [Ideas](https://github.com/orgs/Tokens4Humanity/discussions/categories/ideas) first. If someone raised the same question, join their discussion.
+  - type: textarea
+    id: question
+    attributes:
+      label: What question should we investigate?
+      description: Explain who could use the answer and how it would help.
+    validations:
+      required: true
+  - type: textarea
+    id: experiment
+    attributes:
+      label: What could we test first?
+      description: Suggest a small first experiment and how someone could check it. Include a public source if you have one.
+  - type: textarea
+    id: people
+    attributes:
+      label: Who would like to help?
+      description: Describe what you could contribute, what is missing and whether this belongs in an existing or new repository. Omit private information.

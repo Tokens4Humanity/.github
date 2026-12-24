@@ -7,7 +7,7 @@ Anyone with a GitHub account can help. You can start with one correction, a sour
 * **[Project Giza](https://github.com/Tokens4Humanity/project-giza/issues/15)** — Choose a research question, check a calculation or try to reproduce a proposed construction method. Read the [project guidelines](https://github.com/Tokens4Humanity/project-giza/blob/main/CONTRIBUTING.md) and [research charter](https://github.com/Tokens4Humanity/project-giza/blob/main/RESEARCH_CHARTER.md).
 * **[Geowatch](https://github.com/Tokens4Humanity/geowatch/issues)** — Compare a river gauge with its public source, check an alert translation or report a stale reading. Include the station, source URL, timestamp and time zone. Leave out personal locations and private data.
 
-Read the project's README, license and contribution guide first. Project-specific instructions take precedence. Check existing issues and comment if you'd like to work together. For a new research direction, [open a proposal](https://github.com/Tokens4Humanity/.github/issues/new) with a focused question, public sources and a small first test.
+Read the project's README, license and contribution guide first. Project-specific instructions take precedence. Check existing issues and comment if you'd like to work together. For a new research direction, [open a proposal](https://github.com/orgs/Tokens4Humanity/discussions/new?category=ideas) with a focused question, public sources and a small first test.
 
 ## Use your own AI tokens
 
@@ -26,4 +26,4 @@ Separate what you observed from what you assumed. Include units, dates and uncer
 
 Use only material you have permission to share. Do not post personal records, confidential data or identifiable health information. Treat people affected by disasters and illness with care. Challenge ideas respectfully and give credit for prior work.
 
-We will highlight contributors and their work on [tokens4humanity.com](https://tokens4humanity.com) over time. Tell us in your submission if you prefer a specific public name or would like to stay off the homepage. GitHub activity in public repositories remains public.
+The [homepage](https://tokens4humanity.com/#contributors) highlights the latest work by GitHub contributors to public projects. The list refreshes daily. Check the opt-out box in your pull request to stay off the homepage. Tell us in your submission if you prefer a specific public name or would like to stay off the homepage. GitHub activity in public repositories remains public.
