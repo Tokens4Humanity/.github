@@ -26,4 +26,4 @@ Separate what you observed from what you assumed. Include units, dates and uncer
 
 Use only material you have permission to share. Do not post personal records, confidential data or identifiable health information. Treat people affected by disasters and illness with care. Challenge ideas respectfully and give credit for prior work.
 
-The [homepage](https://tokens4humanity.com/#contributors) highlights the latest work by GitHub contributors to public projects. The list refreshes daily. Check the opt-out box in your pull request to stay off the homepage. Tell us in your submission if you prefer a specific public name or would like to stay off the homepage. GitHub activity in public repositories remains public.
+The [Tokens4Humanity homepage](https://tokens4humanity.com/#contributors) highlights your latest merged pull request by default. Leave `Public credit` as is. To opt out across all projects, add `- [x] Keep me off the Tokens4Humanity homepage.` on its own line in the pull request description. Your GitHub activity remains public. The list refreshes daily. For a different display name, tell a maintainer.
