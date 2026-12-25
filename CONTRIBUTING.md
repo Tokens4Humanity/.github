@@ -20,6 +20,8 @@ If you use an AI tool, use your own account and set a spending limit you are com
 3. **Check the result.** Follow the project's test instructions. Include commands, inputs, expected and actual results, or the steps you used to verify a documentation change. Mention anything you couldn't test.
 4. **Open a pull request** from your branch to the original project. Link the issue, describe the change and include your evidence. Respond to feedback in the same thread. Maintainers review changes before merging.
 
+**If your change creates or changes a visual result, you must attach at least one image to the pull request description.** Show what you built with a screenshot or exported image of the interface, map, chart, diagram or simulation. Follow any additional screenshot requirements in the project guide. Changes with no visual output need no image.
+
 ## Make the work useful to the next person
 
 Separate what you observed from what you assumed. Include units, dates and uncertainty. Describe a result that would change your mind. A failed experiment can save someone else a week. A simulation alone cannot establish what happened.

@@ -6,6 +6,8 @@ Link the issue or question. Credit collaborators and include sources where relev
 
 Include steps, test results and any assumptions or limits. Mention anything untested.
 
+**Image required for visual changes.** Attach at least one screenshot or exported image of the actual result here. Skip this for changes with no visual output.
+
 ## AI assistance, if used
 
 What did the tool help with? What did you verify yourself? Omit secrets and private data.
