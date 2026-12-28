@@ -6,6 +6,9 @@ Anyone with a GitHub account can help. You can start with one correction, a sour
 
 * **[Project Giza](https://github.com/Tokens4Humanity/project-giza/issues/15)** — Choose a research question, check a calculation or try to reproduce a proposed construction method. Read the [project guidelines](https://github.com/Tokens4Humanity/project-giza/blob/main/CONTRIBUTING.md) and [research charter](https://github.com/Tokens4Humanity/project-giza/blob/main/RESEARCH_CHARTER.md).
 * **[Geowatch](https://github.com/Tokens4Humanity/geowatch/issues)** — Compare a river gauge with its public source, check an alert translation or report a stale reading. Include the station, source URL, timestamp and time zone. Leave out personal locations and private data.
+* **[Babel](https://github.com/Tokens4Humanity/babel/issues)** — Compare a passage across editions and cite the source for each reading.
+* **[TAXDAQ](https://github.com/Tokens4Humanity/taxdaq/issues)** — Check an estimate against a public source, including the year, units and assumptions.
+* **[Website](https://github.com/Tokens4Humanity/web/issues)** — Improve the manifesto, project links or contributor credits.
 
 Read the project's README, license and contribution guide first. Project-specific instructions take precedence. Check existing issues and comment if you'd like to work together. For a new research direction, [open a proposal](https://github.com/orgs/Tokens4Humanity/discussions/new?category=ideas) with a focused question, public sources and a small first test.
 
@@ -13,14 +16,23 @@ Read the project's README, license and contribution guide first. Project-specifi
 
 If you use an AI tool, use your own account and set a spending limit you are comfortable with. Tokens pay for work in your own tools. We never need your API key, GitHub token or password. Keep credentials out of commits, issues, prompts, screenshots and logs. Review generated work, check citations against the originals and explain what you verified yourself.
 
-## Submit your contribution
+## Open a pull request
 
-1. **Share an observation.** Open an issue in the project with a source and what you found. You can stop here if you don't write code.
-2. **For file changes, fork the repository.** Create a branch in your fork and commit one focused change. For a small edit you can use GitHub's pencil button in your browser.
-3. **Check the result.** Follow the project's test instructions. Include commands, inputs, expected and actual results, or the steps you used to verify a documentation change. Mention anything you couldn't test.
-4. **Open a pull request** from your branch to the original project. Link the issue, describe the change and include your evidence. Respond to feedback in the same thread. Maintainers review changes before merging.
+Fork the repository, create a branch from `main`, commit one focused change and open a pull request back to `main`. Give it a short title describing the change. No prefix, issue number or model name is required in the title.
 
-**If your change creates or changes a visual result, you must attach at least one image to the pull request description.** Show what you built with a screenshot or exported image of the interface, map, chart, diagram or simulation. Follow any additional screenshot requirements in the project guide. Changes with no visual output need no image.
+1. **Summary of changes** — Explain what changed and why. In the description, use `Refs #123` for a related issue or paste the discussion URL. Use `Closes #123` only if merging resolves it. Write `None` if there is no related thread.
+2. **Scope of work** — Name the affected pages, data or behavior, what you left out and the primary AI model and version used (`None` for no AI, `Unknown` if unavailable). Explain its role and what you verified yourself.
+3. **Verifications and paths** — Give exact URLs or file paths, steps, commands, expected and observed results, and gaps. Attach desktop and mobile screenshots for UI changes or an exported image for other visual results. No image is needed for nonvisual work.
+4. **Findings** — Report results, limits and unsuccessful tests. If several attempts ruled out an approach, consider linking a short [experiment record](https://github.com/Tokens4Humanity/.github/blob/main/llm-thought-process.md) in `docs/experiments/<short-topic>/llm-thought-process.md`. Include evidence and what to avoid. Omit private reasoning, raw chats and secrets.
+
+For AI-assisted work we currently recommend **Opus 5.6** or **GPT 6.3 Astra** as the primary model to coordinate the work. Other tools and contributions without AI are welcome.
+
+Use English for original documentation and code comments. Preserve translations, quotations, source data and proper names. PR checks flag likely non-English prose, broken relative Markdown links and whitespace problems.
+
+
+## Public pages
+
+Give each new public, indexable page a stable URL, a unique title and description, a canonical link and an internal link. List its canonical HTTPS URL once in the project's own sitemap. Include distinct localized pages. Keep redirects, private or noindex pages, transient filters and fragments out of the sitemap. Run the project’s offline indexing check and report added or removed paths. These checks verify discoverability. Search engines decide whether to index a page.
 
 ## Make the work useful to the next person
 

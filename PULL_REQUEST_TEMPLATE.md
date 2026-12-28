@@ -1,16 +1,21 @@
-## What changed and why?
+## Summary of changes
 
-Link the issue or question. Credit collaborators and include sources where relevant.
+<!-- What changed and why? Credit collaborators and cite sources. -->
+Related issue or discussion: <!-- Refs #123, a discussion URL, or None. -->
 
-## How can someone check it?
+## Scope of work
 
-Include steps, test results and any assumptions or limits. Mention anything untested.
+<!-- What is affected? What stays out of scope? -->
+Primary model: <!-- Name and version, None, or Unknown. Note its role and what you checked yourself. -->
 
-**Image required for visual changes.** Attach at least one screenshot or exported image of the actual result here. Skip this for changes with no visual output.
+## Verifications and paths
 
-## AI assistance, if used
+<!-- List exact URLs or file paths, steps, commands, expected and actual results, and anything untested. For new public pages, verify canonical URLs in the sitemap. -->
+**Visual changes require images of the actual result.** Attach desktop and mobile screenshots for UI changes, or an exported image for a chart, diagram or simulation. Skip for nonvisual work.
 
-What did the tool help with? What did you verify yourself? Omit secrets and private data.
+## Findings
+
+<!-- What did you learn? Include limits, failures and open questions. Link llm-thought-process.md if useful. -->
 
 Public credit
 
