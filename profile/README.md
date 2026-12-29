@@ -34,4 +34,4 @@ Fork the project and [open a pull request](https://github.com/Tokens4Humanity/.g
 
 Have a different question? [Start a discussion](https://github.com/orgs/Tokens4Humanity/discussions/categories/ideas) with a source and one way to test it.
 
-[Meet the contributors](https://tokens4humanity.com/#contributors) · [Donate tokens](https://tokens4humanity.com/donate) · [Follow @Tokens4H](https://x.com/Tokens4H)
+[Join the community](https://tokens4humanity.com/join) · [Meet the contributors](https://tokens4humanity.com/#contributors) · [Donate tokens](https://tokens4humanity.com/donate) · [Follow @Tokens4H](https://x.com/Tokens4H)
