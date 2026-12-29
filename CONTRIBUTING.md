@@ -8,6 +8,9 @@ Anyone with a GitHub account can help. You can start with one correction, a sour
 * **[Geowatch](https://github.com/Tokens4Humanity/geowatch/issues)** — Compare a river gauge with its public source, check an alert translation or report a stale reading. Include the station, source URL, timestamp and time zone. Leave out personal locations and private data.
 * **[Babel](https://github.com/Tokens4Humanity/babel/issues)** — Compare a passage across editions and cite the source for each reading.
 * **[TAXDAQ](https://github.com/Tokens4Humanity/taxdaq/issues)** — Check an estimate against a public source, including the year, units and assumptions.
+* **[LiveWar](https://github.com/Tokens4Humanity/livewar/issues)** — Compare the dates of a historical event across two published sources and document where they disagree.
+* **[Via Appia](https://github.com/Tokens4Humanity/via-appia/issues)** — Test a traffic signal change with the same number of vehicles and compare waiting times in each direction.
+* **[PriceCast](https://github.com/Tokens4Humanity/pricecast/issues)** — Check a grocery forecast against the published price for the same city, month and unit.
 * **[Website](https://github.com/Tokens4Humanity/web/issues)** — Improve the manifesto, project links or contributor credits.
 
 Read the project's README, license and contribution guide first. Project-specific instructions take precedence. Check existing issues and comment if you'd like to work together. For a new research direction, [open a proposal](https://github.com/orgs/Tokens4Humanity/discussions/new?category=ideas) with a focused question, public sources and a small first test.
