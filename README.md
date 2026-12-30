@@ -14,6 +14,4 @@
 
 This repository holds the organization’s [contribution guide](CONTRIBUTING.md), [default pull request template](PULL_REQUEST_TEMPLATE.md) and community checks.
 
-In [Byproduct](https://github.com/Tokens4Humanity/byproduct), we’re tracing what happens to the paper, plastic and aluminum in a [shelf-stable milk carton](https://byproduct.io/check/carton) after it goes in the recycling bin.
-
 [Explore all eight projects](profile/README.md#pick-a-question) or [propose a research question](https://github.com/orgs/Tokens4Humanity/discussions/categories/ideas).
