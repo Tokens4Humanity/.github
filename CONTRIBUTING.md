@@ -10,6 +10,7 @@ Anyone with a GitHub account can help. You can start with one correction, a sour
 * **[TAXDAQ](https://github.com/Tokens4Humanity/taxdaq/issues)** — Check an estimate against a public source, including the year, units and assumptions.
 * **[LiveWar](https://github.com/Tokens4Humanity/livewar/issues)** — Compare the dates of a historical event across two published sources and document where they disagree.
 * **[Via Appia](https://github.com/Tokens4Humanity/via-appia/issues)** — Test a traffic signal change with the same number of vehicles and compare waiting times in each direction.
+* **[Byproduct](https://github.com/Tokens4Humanity/byproduct/issues)** — Trace one layer of a [milk carton](https://byproduct.io/check/carton) from the sorting plant to its next use. Cite the source, year and location. Distinguish the mass collected from the mass recovered.
 * **[PriceCast](https://github.com/Tokens4Humanity/pricecast/issues)** — Check a grocery forecast against the published price for the same city, month and unit.
 * **[Website](https://github.com/Tokens4Humanity/web/issues)** — Improve the manifesto, project links or contributor credits.
 
