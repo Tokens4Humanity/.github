@@ -24,7 +24,7 @@ Take the Great Pyramid. Suppose a crew could haul a stone up a ramp. How would t
 | [TAXDAQ](https://github.com/Tokens4Humanity/taxdaq) | Why do neighboring cities pay different prices for the same goods? |
 | [Babel](https://github.com/Tokens4Humanity/babel) | What did we lose in translation as manuscripts passed from hand to hand? |
 | [Via Appia](https://github.com/Tokens4Humanity/via-appia) | Can we cut traffic jams without building a single new road? |
-| [Byproduct](https://github.com/Tokens4Humanity/byproduct) | [How much of a milk carton actually gets recycled?](https://byproduct.io/check/carton) |
+| [Byproduct](https://github.com/Tokens4Humanity/byproduct) | How much of a milk carton actually gets recycled? |
 | [PriceCast](https://github.com/Tokens4Humanity/pricecast) | What will your groceries cost in 90 days? |
 
 ## You’re one pull request away from being a contributor
