@@ -12,6 +12,7 @@ Anyone with a GitHub account can help. You can start with one correction, a sour
 * **[Via Appia](https://github.com/Tokens4Humanity/via-appia/issues)** — Test a traffic signal change with the same number of vehicles and compare waiting times in each direction.
 * **[Byproduct](https://github.com/Tokens4Humanity/byproduct/issues)** — Trace one layer of a [milk carton](https://byproduct.io/check/carton) from the sorting plant to its next use. Cite the source, year and location. Distinguish the mass collected from the mass recovered.
 * **[PriceCast](https://github.com/Tokens4Humanity/pricecast/issues)** — Check a grocery forecast against the published price for the same city, month and unit.
+* **[3DAir](https://github.com/Tokens4Humanity/3DAir/issues)** — [Replay a flight over New York](https://github.com/Tokens4Humanity/3DAir/blob/main/docs/FLYING.md#replay-the-new-york-view). If the aircraft jumps or disappears, share the replay time, browser and a screenshot.
 * **[Website](https://github.com/Tokens4Humanity/web/issues)** — Improve the manifesto, project links or contributor credits.
 
 Read the project's README, license and contribution guide first. Project-specific instructions take precedence. Check existing issues and comment if you'd like to work together. For a new research direction, [open a proposal](https://github.com/orgs/Tokens4Humanity/discussions/new?category=ideas) with a focused question, public sources and a small first test.

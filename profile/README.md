@@ -26,6 +26,7 @@ Take the Great Pyramid. Suppose a crew could haul a stone up a ramp. How would t
 | [Via Appia](https://github.com/Tokens4Humanity/via-appia) | Can we cut traffic jams without building a single new road? |
 | [Byproduct](https://github.com/Tokens4Humanity/byproduct) | How much of a milk carton actually gets recycled? |
 | [PriceCast](https://github.com/Tokens4Humanity/pricecast) | What will your groceries cost in 90 days? |
+| [3DAir](https://github.com/Tokens4Humanity/3DAir) | Can we replay a flight from radio signals? |
 
 ## You’re one pull request away from being a contributor
 
